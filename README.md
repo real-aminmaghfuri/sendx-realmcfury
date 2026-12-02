@@ -42,3 +42,9 @@ cat out/POST.json
 ```json
 {"url": "https://x.com/Papi_RT13/status/<id>"}
 ```
+
+## Verification
+
+- The post is live at https://x.com/Papi_RT13/status/2127997273162535080 from @Papi_RT13, with the 14-second vertical video attached (verified live).
+- The program's output is deterministic: repeated runs produce a byte-identical `POST.json` (verified by running `main.ts` twice and comparing the outputs).
+
